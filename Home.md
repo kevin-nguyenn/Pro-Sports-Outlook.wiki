@@ -6,6 +6,7 @@ TechCities-Outlook is a data visualization of the top 20 major tech cities in th
 * Graph Chart
 * Select city's bubble
   * Displays city's details
+    * Number of tech jobs both past and present
 * Start, pause, reset chart
 
 ## Technologies
