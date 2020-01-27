@@ -18,4 +18,5 @@ TechCities-Outlook is a data visualization of the top 20 major tech cities in th
 * City bubbles - 1 day
 * Play functionality - 2 days
 
-
+## Wireframes
+This app will consist of a chart, chart controls, and navlinks to my LinkedIn and the Github. The chart controls will allow user start and stop the chart. Each city will have an interactive bubble that displays that city's details. 
